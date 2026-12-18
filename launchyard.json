@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Steady Mill",
+    "slug": "steady-mill",
+    "genre": "utility",
+    "seed": 155397079,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "log_scanner",
+        "name": "Log Scanner",
+        "desc": "Parse files for ERROR and WARN lines"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "watch_poll",
+        "name": "Snapshot Poller",
+        "desc": "Compare directory state between ticks"
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_ops",
+        "name": "Amber Ops",
+        "desc": "Amber on warm black",
+        "extra": {
+          "accent": "#FBBF24",
+          "bg": "#1C1917",
+          "danger": "#F87171",
+          "text": "#F5F0E6"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -4,
+      "name_max": 47,
+      "notes_limit": 16,
+      "poll_ticks": 3,
+      "tone_shift": 0
+    },
+    "description": "Steady Mill is a small tool built in Rust for one job: Log Scanner. Results go through Snapshot Poller, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "cd652429f48624543dd26bd0896511d33763103203fc4f97f94f8e6eab0bb289",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
